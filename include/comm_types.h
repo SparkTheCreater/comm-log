@@ -9,8 +9,14 @@
 #endif
 #endif
 
+#if defined(_WIN32)
+#ifndef CALLBACK
+#define CALLBACK __stdcall
+#endif
+#else
 #ifndef CALLBACK
 #define CALLBACK
+#endif
 #endif
 
 typedef int8_t int8;
